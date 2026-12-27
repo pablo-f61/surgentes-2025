@@ -95,6 +95,13 @@ p {
   font-size: 16px;
   letter-spacing: 0.3em;
 }
+
+.miro {
+  /*opacity: 0.4;*/
+  font-size: 16px;
+  letter-spacing: 0.3em;
+}
+
 .glitch-link:hover {
   opacity: 2;
 }
