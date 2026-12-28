@@ -90,6 +90,19 @@ p {
   border: none;
 }
 
+.elMiro {
+  display: inline-block;
+  opacity: 0.6;
+  font-size: 30px;
+  letter-spacing: 0.3em;
+  color: rgb(13, 13, 13);
+  transition: opacity 0.2s ease;
+}
+
+.elMiro:hover {
+  opacity: 1;
+}
+
 
 .glitch-link {
   opacity: 0.3;
